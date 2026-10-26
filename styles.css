@@ -861,9 +861,9 @@ html.bb-theme-nord-snow body::-webkit-scrollbar-thumb {
    ========================================================================== */
 
 /* ---------- HEADER & LAYOUT ---------- */
-header.themed-logo-background-primary-fill[role="banner"] {
+/* header.themed-logo-background-primary-fill[role="banner"] {
   background-color: var(--palette-background-default) !important;
-}
+} */
 
 
 /* ---------- COURSE OVERVIEW ---------- */
