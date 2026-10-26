@@ -99,11 +99,14 @@ html.bb-theme-nord-snow {
 
     --bb-ui-surface:        var(--palette-background-paper);
     --bb-ui-surface-hover:  var(--palette-background-b2);
+    --bb-ui-surface-subtle: var(--palette-background-b4);
     --bb-ui-field-bg:       var(--palette-background-paper);
     --bb-ui-text-primary:   var(--palette-text-primary);
     --bb-ui-text-secondary: var(--palette-text-secondary);
     --bb-ui-text-muted:     var(--palette-text-disabled);
     --bb-ui-border:         var(--palette-border-main);
+    --bb-ui-border-field:   var(--palette-formfield-border);
+    --bb-ui-accent:         var(--palette-selection-color);
 }
 
 /* --- Nord Polar Night (Dark theme) --- */
