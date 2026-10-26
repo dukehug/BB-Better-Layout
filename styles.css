@@ -732,32 +732,22 @@ html:is(
     box-shadow: 4px 0 16px #0f172a29 !important;
 }
 
+/* ==========================================================================
+   PART 1: THEME-SCOPED RULES
+   ========================================================================== */
 
-/* ================================================== */
-/* ================================================== */
-/* ================================================== */
-/* ================================================== */
-/* ================================================== */
-/* ================================================== */
-/* ================================================== */
-/* ================================================== */
-/* ================================================== */
-/* ================================================== */
-/* ================================================== */
-/* ================================================== */
-/* ================================================== */
-/* ================================================== */
-/* ================================================== */
-
+/* ---------- STREAM (route: stream) ---------- */
 html.bb-route-stream.bb-theme-nord-snow .stream-item-container .stream-panel-activity-icon {
-    background-color: var(--palette-background-default) !important;
+  background-color: var(--palette-background-default) !important;
 }
 
 html.bb-route-stream.bb-theme-nord-snow .stream-item-container .button--secondary {
-    background-color: var(--palette-background-paper) !important;
-    border-color: var(--bb-ui-border) !important;
+  background-color: var(--palette-background-paper) !important;
+  border-color: var(--bb-ui-border) !important;
 }
 
+
+/* ---------- CARDS, LIST ITEMS, CHIPS, BADGES ---------- */
 html.bb-theme-nord-snow .itemContainer,
 html.bb-theme-nord-snow .content-list-item,
 html.bb-theme-nord-snow .content-list-item *,
@@ -767,11 +757,13 @@ html.bb-theme-nord-snow .grading-card *,
 html.bb-theme-nord-snow .MuiBadge-badge,
 html.bb-theme-nord-snow bb-ui-chip.react-container *,
 html.bb-theme-nord-snow input-search-box.react-container * {
-    background-color: var(--palette-background-b4) !important;
-    border: 0 !important;
-    color: var(--palette-text-primary) !important;
+  background-color: var(--palette-background-b4) !important;
+  border: 0 !important;
+  color: var(--palette-text-primary) !important;
 }
 
+
+/* ---------- TYPOGRAPHY & LINKS ---------- */
 html.bb-theme-nord-snow a,
 html.bb-theme-nord-snow *:not(:is(
         .bb-weekly-schedule-event,
@@ -784,58 +776,114 @@ html.bb-theme-nord-snow *:not(:is(
         .bb-course-navigation nav[aria-label="course"] :is(a, button).active,
         .bb-course-navigation nav[aria-label="course"] :is(a, button).active *,
     )) {
-    color: var(--palette-text-primary) !important;
+  color: var(--palette-text-primary) !important;
 }
 
+/* repeated .MuiTypography-root is intentional (specificity bump) */
 html.bb-theme-nord-snow div div div h1.MuiTypography-body1.MuiTypography-root.MuiTypography-root {
-    color: var(--palette-selection-color) !important;
+  color: var(--palette-selection-color) !important;
 }
 
-html.bb-theme-nord-snow *[aria-busy="true"],
+
+/* ---------- HEADER & LAYOUT ---------- */
+html.bb-theme-nord-snow header {
+  border: 0 !important;
+}
+
+html.bb-theme-nord-snow *[aria-busy="true"],                      /* loading states */
 html.bb-theme-nord-snow *[data-loading],
-html.bb-theme-nord-snow .MuiFormLabel-root,
-html.bb-theme-nord-snow .MuiFormLabel-root *,
-html.bb-theme-nord-snow .send-wrapper,
+html.bb-theme-nord-snow .send-wrapper,                            /* send box */
+html.bb-theme-nord-snow .side-panel-content *,                    /* side panel */
+html.bb-theme-nord-snow .external-submissions-header *,           /* submissions header */
+html.bb-theme-nord-snow .button-group,                            /* button group */
+html.bb-theme-nord-snow .button-group *,
+html.bb-theme-nord-snow bb-participants-search *,                 /* participants search */
+html.bb-theme-nord-snow content-header,                           /* content header */
+html.bb-theme-nord-snow content-header *,
+html.bb-theme-nord-snow institution-tools-grid,                   /* institution tools */
+html.bb-theme-nord-snow institution-tools-grid *,
+html.bb-theme-nord-snow learning-module-content-navigator * {     /* learning module navigator */
+  background-color: var(--palette-background-default) !important;
+  color: var(--palette-text-primary) !important;
+}
+
+
+/* ---------- TABLES & GRADES ---------- */
 html.bb-theme-nord-snow .MuiTable-root,
 html.bb-theme-nord-snow .MuiTable-root *,
-html.bb-theme-nord-snow .side-panel-content *,
-html.bb-theme-nord-snow .external-submissions-header *,
-html.bb-theme-nord-snow .button-group,
-html.bb-theme-nord-snow .button-group *,
-html.bb-theme-nord-snow bb-participants-search *,
 html.bb-theme-nord-snow course-student-grade div table,
-html.bb-theme-nord-snow course-student-grade div table *,
-html.bb-theme-nord-snow content-header,
-html.bb-theme-nord-snow content-header *,
-html.bb-theme-nord-snow institution-tools-grid,
-html.bb-theme-nord-snow institution-tools-grid *,
-html.bb-theme-nord-snow learning-module-content-navigator *,
-header.themed-logo-background-primary-fill[role="banner"],
-course-overview-management.course-overview-management *,
-.MuiFormLabel-root,
-.MuiInputLabel-root {
-    background-color: var(--palette-background-default) !important;
-    color: var(--palette-text-primary) !important;
-}
-
-html.bb-theme-nord-snow header {
-    border: 0 !important;
+html.bb-theme-nord-snow course-student-grade div table * {
+  background-color: var(--palette-background-default) !important;
+  color: var(--palette-text-primary) !important;
 }
 
 html.bb-theme-nord-snow .student-grade-overview {
-    border-bottom: 0 solid var(--palette-selection-color) !important;
+  border-bottom: 0 solid var(--palette-selection-color) !important;
 }
 
 html.bb-theme-nord-snow bb-ui-student-tabs div div div span.MuiTabs-indicator {
-    background-color: var(--palette-selection-color) !important;
+  background-color: var(--palette-selection-color) !important;
+}
+
+
+/* ---------- FORMS (labels first, then transparent form controls) ---------- */
+html.bb-theme-nord-snow .MuiFormLabel-root,
+html.bb-theme-nord-snow .MuiFormLabel-root * {
+  background-color: var(--palette-background-default) !important;
+  color: var(--palette-text-primary) !important;
+}
+
+html.bb-theme-nord-snow .MuiFormControl-root,
+html.bb-theme-nord-snow .MuiFormControl-root * {
+  background-color: transparent !important;
+}
+
+
+/* ---------- SCROLLBAR ---------- */
+html.bb-theme-nord-snow body {
+  scrollbar-width: thin !important;
+  scrollbar-color: var(--palette-scrollbar-thumb) var(--palette-scrollbar-bg) !important; /* Thumb color | Track color */
+}
+
+html.bb-theme-nord-snow body::-webkit-scrollbar-track {
+  background: var(--palette-scrollbar-bg) !important;
+  border-radius: 8px !important;
+}
+
+html.bb-theme-nord-snow body::-webkit-scrollbar-thumb {
+  background-color: var(--palette-scrollbar-thumb) !important;
+  border-radius: 8px !important;
+}
+
+
+/* ==========================================================================
+   PART 2: GLOBAL RULES (not theme-scoped, same as original)
+   ========================================================================== */
+
+/* ---------- HEADER & LAYOUT ---------- */
+header.themed-logo-background-primary-fill[role="banner"] {
+  background-color: var(--palette-background-default) !important;
+}
+
+
+/* ---------- COURSE OVERVIEW ---------- */
+course-overview-management.course-overview-management * {
+  background-color: var(--palette-background-default) !important;
+  color: var(--palette-text-primary) !important;
 }
 
 course-overview-management.course-overview-management div:has(> * > #courses-overview-filter-search),
 button[data-analytics-id="course.pagination.size.selector.components.pagination.pageSizeDropdown.button"],
-div:has(> div[data-analytics-id="courses.overview.view.toggle"] > label[data-analytics-id="courses.overview.view.toggle.list"]),
-html.bb-theme-nord-snow .MuiFormControl-root,
-html.bb-theme-nord-snow .MuiFormControl-root * {
-    background-color: transparent !important;
+div:has(> div[data-analytics-id="courses.overview.view.toggle"] > label[data-analytics-id="courses.overview.view.toggle.list"]) {
+  background-color: transparent !important;
+}
+
+
+/* ---------- FORMS ---------- */
+.MuiFormLabel-root,
+.MuiInputLabel-root {
+  background-color: var(--palette-background-default) !important;
+  color: var(--palette-text-primary) !important;
 }
 
 #courses-overview-filter-terms-label,
@@ -848,30 +896,13 @@ html.bb-theme-nord-snow .MuiFormControl-root * {
 #streams-filter-label::before,
 .MuiFormLabel-root.MuiInputLabel-root,
 .MuiFormLabel-root.MuiInputLabel-root::before {
-    background-color: transparent !important;
-    background: none !important;
+  background-color: transparent !important;
+  background: none !important;
 }
 
 .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline,
 div.MuiTextField-root.MuiFormControl-root.MuiFormControl-fullWidth.MuiTextField-root {
   border: 3px solid var(--palette-formfield-border) !important;
-}
-
-/* === Scrollbar === */
-
-body {
-  scrollbar-width: thin !important;
-  scrollbar-color: var(--palette-scrollbar-thumb) var(--palette-scrollbar-bg) !important; /* Thumb color | Track color */
-}
-
-body::-webkit-scrollbar-track {
-  background: var(--palette-scrollbar-bg) !important;
-  border-radius: 8px !important;
-}
-
-body::-webkit-scrollbar-thumb {
-  background-color: var(--palette-scrollbar-thumb) !important;
-  border-radius: 8px !important;
 }
 
 /* =========================================
