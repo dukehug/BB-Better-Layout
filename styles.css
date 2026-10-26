@@ -69,7 +69,7 @@ html.bb-theme-nord-snow {
     --palette-text-hint:          #5e81ac;
     --palette-text-disabled:      #596575;
     --palette-border-main:        #d8dee9;
-    --palette-border-dark:        #c8d0dc;
+    --palette-border-dark:        #c8d0dc; 
     --palette-divider:            #2e344024;
     --palette-action-active:      #4c566a;
     --palette-action-hover:       #2e344014;
@@ -148,14 +148,6 @@ html.bb-theme-nord-night {
     --bottom-link-text:     #e5e9f0;
     --bottom-link-border:   #4c566a;
     --bottom-link-bg:       #2e3440;
-
-    --bb-ui-surface:        var(--palette-background-paper);
-    --bb-ui-surface-hover:  var(--palette-background-b2);
-    --bb-ui-field-bg:       var(--palette-background-paper);
-    --bb-ui-text-primary:   var(--palette-text-primary);
-    --bb-ui-text-secondary: var(--palette-text-secondary);
-    --bb-ui-text-muted:     var(--palette-text-disabled);
-    --bb-ui-border:         var(--palette-border-main);
 }
 
 /* --- Paper Reading（暖色紙張閱讀模式）---
@@ -737,36 +729,30 @@ html:is(
     box-shadow: 4px 0 16px #0f172a29 !important;
 }
 
-html.bb-route-stream.bb-theme-nord-snow .stream-item-container .element-details,
-html.bb-route-stream.bb-theme-nord-snow .stream-item-container .context a,
-html.bb-route-stream.bb-theme-nord-snow .stream-item-container .name a {
-    color: var(--bb-ui-text-primary) !important;
-}
 
-html.bb-route-stream.bb-theme-nord-snow .stream-item-container .timestamp,
-html.bb-route-stream.bb-theme-nord-snow .stream-item-container .context span {
-    color: var(--bb-ui-text-secondary) !important;
-    opacity: 1 !important;
-}
-
-html.bb-route-stream.bb-theme-nord-snow .stream-item-container:hover .stream-panel-activity-card,
-html.bb-route-stream.bb-theme-nord-snow .stream-item-container:hover .element-details,
-html.bb-route-stream.bb-theme-nord-snow .stream-item-container:hover .context,
-html.bb-route-stream.bb-theme-nord-snow .stream-item-container:hover .name,
-html.bb-route-stream.bb-theme-nord-snow .stream-item-container:hover a,
-html.bb-route-stream.bb-theme-nord-snow .stream-item-container:hover span {
-    color: var(--bb-ui-text-primary) !important;
-}
+/* ================================================== */
+/* ================================================== */
+/* ================================================== */
+/* ================================================== */
+/* ================================================== */
+/* ================================================== */
+/* ================================================== */
+/* ================================================== */
+/* ================================================== */
+/* ================================================== */
+/* ================================================== */
+/* ================================================== */
+/* ================================================== */
+/* ================================================== */
+/* ================================================== */
 
 html.bb-route-stream.bb-theme-nord-snow .stream-item-container .stream-panel-activity-icon {
-    background-color: var(--bb-ui-surface) !important;
-    color: var(--bb-ui-text-primary) !important;
+    background-color: var(--palette-background-default) !important;
 }
 
 html.bb-route-stream.bb-theme-nord-snow .stream-item-container .button--secondary {
-    background-color: var(--palette-background-b4) !important;
+    background-color: var(--palette-background-paper) !important;
     border-color: var(--bb-ui-border) !important;
-    color: var(--bb-ui-text-primary) !important;
 }
 
 html.bb-theme-nord-snow .itemContainer,
@@ -846,7 +832,7 @@ button[data-analytics-id="course.pagination.size.selector.components.pagination.
 div:has(> div[data-analytics-id="courses.overview.view.toggle"] > label[data-analytics-id="courses.overview.view.toggle.list"]),
 html.bb-theme-nord-snow .MuiFormControl-root,
 html.bb-theme-nord-snow .MuiFormControl-root * {
-    background-color: var(--palette-background-b1) !important;
+    background-color: transparent !important;
 }
 
 #courses-overview-filter-terms-label,
