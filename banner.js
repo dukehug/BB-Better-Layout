@@ -31,13 +31,14 @@
             const contentKey = `${titleText}|${sectionNumber}`;
 
             // Blackboard rerenders cards often, so avoid rebuilding unchanged banners.
-            if (banner.dataset.bbContentKey === contentKey) return;
+            if (banner.dataset.bbContentKey === contentKey
+                && banner.querySelector('.bb-custom-banner-text')?.textContent === titleText) return;
             banner.dataset.bbContentKey = contentKey;
             banner.innerHTML = '';
 
             const title = document.createElement('div');
             title.className = 'bb-custom-banner-text';
-            title.innerText = titleText;
+            title.textContent = titleText;
             banner.appendChild(title);
 
             if (sectionNumber) {

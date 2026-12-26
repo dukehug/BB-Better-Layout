@@ -1441,6 +1441,19 @@ html.bb-custom-course-cover course-banner [class*="courseBannerWrapper"] > [clas
    8. 課程 Banner
    ========================================= */
 
+html.bb-route-courses bb-base-course-card .course-element-card {
+    border-radius: 15px !important;
+    overflow: clip !important;
+}
+
+/* 保留課程連結的無障礙名稱，僅在格狀卡片已有橫幅標題時隱藏重複文字。 */
+html.bb-route-courses .multi-column-view .course-element-card:has(> .course-banner > .bb-custom-banner-text:not(:empty)) h4.js-course-title-element {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    clip-path: inset(50%) !important;
+}
+
 bb-base-course-card .course-banner {
     background-image: none !important;
     background-color: var(--banner-bg) !important;
